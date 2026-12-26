@@ -24,6 +24,10 @@ The interactive dashboard transforms sales data into meaningful business insight
 | DAX | Measures and KPI calculations |
 | Power BI Data Model | Data relationships and analytical reporting |
 
+## Dashboard
+
+![Sales Analysis Dashboard](https://github.com/user-attachments/assets/c6ebddb9-1d52-44ad-a5ac-987ade72c5ff)
+
 ## Dataset Description
 
 The project uses the Classic Models sales dataset, containing information related to customers, products, orders, employees, and offices.
